@@ -16,16 +16,16 @@ public:
 
     int maxAreaOfIsland(vector<vector<int>>& grid) {
         int n = grid.size(), m = grid[0].size();
-        int harshu = 0;
+        int t = 0;
 
         for(int i = 0; i < n; i++) {
             for(int j = 0; j < m; j++) {
                 if(grid[i][j] == 1) {
-                    harshu = max(harshu, dfs(grid, i, j));
+                    t = max(t, dfs(grid, i, j));
                 }
             }
         }
 
-        return harshu;
+        return t;
     }
 };
